@@ -19,8 +19,8 @@ import sbt.*
 object AppDependencies {
   import play.sbt.PlayImport.*
 
-  private val bootstrapVersion         = "10.8.0"
-  private val playVersion              = "13.16.0"
+  private val bootstrapVersion         = "10.10.0"
+  private val playVersion              = "13.19.0"
 
   val compile: Seq[ModuleID] = Seq(
     ws,
@@ -31,8 +31,8 @@ object AppDependencies {
 
   val test: Seq[ModuleID] = Seq(
     "uk.gov.hmrc" %% "bootstrap-test-play-30" % bootstrapVersion % Test,
-    "org.jsoup"   %  "jsoup"                  % "1.23.2"         % Test,
-    "org.mockito" %  "mockito-core"           % "5.24.0"         % Test
+    "org.jsoup"   %  "jsoup"                  % "1.24.1"         % Test,
+    "org.mockito" %  "mockito-core"           % "5.25.0"         % Test
   )
 
   def apply(): Seq[ModuleID] = compile ++ test
